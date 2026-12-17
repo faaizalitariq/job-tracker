@@ -37,9 +37,3 @@ src/
     useLocalStorage.js     useState that saves itself
   index.css                all styles
 ```
-
-## Ideas to extend it
-
-- Edit a job after adding it
-- Move the data to a FastAPI + PostgreSQL backend with login
-- Add a filter by date, plus a small chart of how many jobs are in each stage
